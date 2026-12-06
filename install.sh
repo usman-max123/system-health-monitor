@@ -6,7 +6,7 @@
 #  Email   : mu2355302usman@gmail.com
 #  GitHub  : https://github.com/usman-max123
 #  Version : 1.0.0
-#  Created : 2025-01-6
+#  Created : 2025-12-6
 #  License : MIT
 #
 #  A bash script for monitoring CPU, memory, disk, network,
